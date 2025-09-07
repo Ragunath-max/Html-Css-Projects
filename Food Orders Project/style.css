@@ -1,0 +1,95 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.header{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+ul,li{
+    display: flex;
+}
+
+ul{
+    color: gray;
+    justify-content: center;
+}
+
+li:hover{
+    color: white;
+    cursor: pointer;
+
+}
+
+.box{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    margin: 5px;
+    text-align: center;
+}
+
+.box h1:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    
+}
+
+.box img{
+    height: 220px;
+    width: 220px;
+}
+
+.products div{
+    width: 220px;
+}
+
+.products{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    
+    
+}
+
+.Contact{
+    background-color: black;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.Contact form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    
+
+}
+
+.Contact input{
+    width: 200px;
+    padding: 5px;
+    
+}
+
+.Contact button{
+    width: 400px;
+    padding: 10px;
+    background-color: yellow;
+    font-weight: bold;
+}
+
+.Contact button:hover{
+    background: gold;
+    cursor: pointer;
+}
+
+
